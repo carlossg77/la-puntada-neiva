@@ -3296,3 +3296,62 @@ body.pagina-lista .hero-stagger {
     display: none;
   }
 }
+
+/* Estilos para las tarjetas de marcas con logos reales */
+.tarjeta-marca {
+  background: #1a1a1a;
+  border: 1px solid #c5a85c;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.tarjeta-marca:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(197, 168, 92, 0.25);
+  border-color: #ffd700;
+}
+
+.contenedor-logo {
+  width: 100%;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+/* Fondos adaptados según el logo original */
+.contenedor-logo.bg-black {
+  background-color: #0b0b0b !important;
+}
+
+.contenedor-logo.bg-white {
+  background-color: #ffffff !important;
+}
+
+.logo-real {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.nombre-marca {
+  color: #f1f1f1;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
