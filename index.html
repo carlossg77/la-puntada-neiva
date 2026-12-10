@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light">
+  <title>La Puntada | 55 Años - Maquinaria Textil y Repuestos en Neiva</title>
+  <meta name="description" content="La Puntada en Neiva: 55 años de experiencia en venta de máquinas de coser industriales y familiares, repuestos originales, planchas, cortadoras y servicio técnico especializado.">
+  <meta name="keywords" content="máquinas de coser Neiva, repuestos máquinas de coser, plana industrial, fileteadora, collarín, servicio técnico máquinas de coser Huila, La Puntada">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://la-puntada-neiva.vercel.app/">
+
+  <!-- Vista previa al compartir en WhatsApp y redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="La Puntada | 55 Años - Maquinaria Textil y Repuestos en Neiva">
+  <meta property="og:description" content="Catálogo de máquinas industriales, familiares, repuestos a domicilio y servicio técnico especializado en Neiva, Huila.">
+  <meta property="og:image" content="https://la-puntada-neiva.vercel.app/img/logo_la_puntada.jpg">
+
+  <!-- Datos estructurados para Google (Negocio Local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "La Puntada",
+    "description": "Venta de máquinas de coser industriales y familiares, repuestos, insumos y servicio técnico especializado con 55 años de trayectoria.",
+    "telephone": "+573204074828",
+    "email": "lapuntadaneiva@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carrera 2 # 9-10 Centro",
+      "addressLocality": "Neiva",
+      "addressRegion": "Huila",
+      "addressCountry": "CO"
+    },
+    "openingHours": "Mo-Sa 08:30-18:00"
+  }
+  </script>
+
+  <link rel="icon" href="img/logo_la_puntada.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <style>
+    /* Evita que el modo oscuro automático del celular oscurezca la página */
+    :root, html, body {
+      color-scheme: light only !important;
+      forced-color-adjust: none;
+    }
+    body {
+      background-color: #FAF8F5 !important;
+      color: #18181B !important;
+    }
+
+    /* Evita que la barra de categorías atrape el scroll vertical en celulares */
+    .categorias-visuales-seccion,
+    .categorias-visuales-grid {
+      overflow: visible !important;
+      max-height: none !important;
+      height: auto !important;
+    }
+
+    @media (max-width: 768px) {
+      .categorias-visuales-grid {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 10px !important;
+      }
+      .cat-tile {
+        min-width: 0 !important;
+        width: 100% !important;
+        padding: 14px 8px !important;
+      }
+      .cat-tile span {
+        font-size: 0.78rem !important;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .categorias-visuales-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+    }
+  </style>
+</head>
+<body class="splash-activo">
+
+  <!-- PANTALLA DE BIENVENIDA ANIMADA -->
+  <div id="splash-intro" class="splash-intro" aria-hidden="true">
+    <div class="splash-fondo-brillo"></div>
+
+    <div id="splash-etapa-maquina" class="splash-etapa splash-maquina-stage activa">
+      <div class="maquina-escena">
+        <svg class="maquina-svg" viewBox="0 0 320 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="oroMaquina" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F5DC8E"/>
+              <stop offset="50%" stop-color="#D4AF37"/>
+              <stop offset="100%" stop-color="#9E7B18"/>
+            </linearGradient>
+            <linearGradient id="cuerpoMaquina" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#282622"/>
+              <stop offset="100%" stop-color="#131317"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="160" cy="186" rx="126" ry="9" fill="rgba(0,0,0,0.55)"/>
+          <rect x="193" y="21" width="16" height="22" rx="3" fill="url(#oroMaquina)"/>
+          <line x1="201" y1="16" x2="201" y2="46" stroke="#F0D27A" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M193 28 H94 L82 64 L82 114" stroke="#F0D27A" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.9"/>
+          <path d="M62 66 C62 53 72 45 86 45 H226 C244 45 256 57 256 75 V152 H270 C276 152 280 156 280 162 V173 C280 179 276 183 270 183 H48 C42 183 38 179 38 173 V162 C38 156 42 152 48 152 H196 V94 C196 86 190 82 181 82 H112 C104 82 99 87 99 95 V106 C99 113 94 118 87 118 H73 C66 118 62 113 62 106 Z" fill="url(#cuerpoMaquina)" stroke="url(#oroMaquina)" stroke-width="2.2"/>
+          <path d="M92 61 H220 C230 61 236 67 236 77 V138" stroke="url(#oroMaquina)" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/>
+          <circle cx="82" cy="86" r="6" fill="#17171C" stroke="url(#oroMaquina)" stroke-width="1.8"/>
+          <circle cx="82" cy="86" r="2" fill="#F0D27A"/>
+          <g class="maquina-volante">
+            <circle cx="262" cy="92" r="21" fill="#17171C" stroke="url(#oroMaquina)" stroke-width="3"/>
+            <circle cx="262" cy="92" r="6" fill="url(#oroMaquina)"/>
+            <line x1="262" y1="73" x2="262" y2="111" stroke="#F0D27A" stroke-width="2"/>
+            <line x1="243" y1="92" x2="281" y2="92" stroke="#F0D27A" stroke-width="2"/>
+          </g>
+          <g class="maquina-aguja">
+            <rect x="79.5" y="112" width="4" height="22" rx="1.5" fill="#E4E4E7"/>
+            <path d="M81.5 134 L81.5 151" stroke="#F5DC8E" stroke-width="1.9" stroke-linecap="round"/>
+          </g>
+          <path class="maquina-prensatela" d="M74 147 H91 L94 144" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round"/>
+          <rect x="64" y="152" width="38" height="3.5" rx="1.5" fill="#F0D27A"/>
+          <line class="maquina-puntada-activa" x1="82" y1="167" x2="246" y2="167" stroke="#F0D27A" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <div class="maquina-estado">
+          <div class="maquina-barra-avance">
+            <span class="maquina-barra-relleno"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="splash-etapa-logo" class="splash-etapa splash-logo-stage">
+      <div class="splash-contenido">
+        <div class="splash-logo-wrapper">
+          <div class="splash-anillo-onda"></div>
+          <div class="splash-anillo-costura"></div>
+          <div class="splash-medallon">
+            <img src="img/logo_la_puntada.jpg" alt="Logo La Puntada - 55 años">
+          </div>
+        </div>
+        <div class="splash-textos">
+          <span class="splash-marca">LA PUNTADA</span>
+          <span class="splash-submarca">55 AÑOS • TODO EN MÁQUINA DE COSER</span>
+          <div class="splash-linea-puntada">
+            <span class="splash-progreso" id="splash-progreso-logo"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="top-bar">
+    <div class="contenedor top-bar-contenido">
+      <div class="top-contacto">
+        <a href="https://wa.me/573204074828" target="_blank" rel="noopener noreferrer" class="top-link-destacado">
+          <span class="icono-dorado">📞</span> (+57) 320 407 4828
+        </a>
+        <span class="separador">|</span>
+        <span><span class="icono-dorado">✉️</span> lapuntadaneiva@gmail.com</span>
+      </div>
+      <div class="top-enlaces">
+        <span><span class="icono-dorado">🚚</span> Envíos seguros a toda Colombia</span>
+        <span class="separador">|</span>
+        <a href="#catalogo" id="top-link-catalogo">Ventas al por Mayor y Detal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CABECERA PRINCIPAL -->
+  <header class="header-principal">
+    <div class="contenedor header-contenido">
+      <a href="#" id="logo-inicio" class="logo">
+        <div class="logo-medallon">
+          <img src="img/logo_la_puntada.jpg" alt="Logo La Puntada - 55 años">
+        </div>
+        <div class="logo-texto">
+          <span class="marca">LA PUNTADA</span>
+          <span class="submarca">55 AÑOS • TODO EN MÁQUINA DE COSER</span>
+        </div>
+      </a>
+
+      <div class="buscador-contenedor">
+        <select id="select-categoria-buscador" class="oculto" aria-hidden="true" tabindex="-1">
+          <option value="todas">Todas las categorías</option>
+          <option value="industriales">Máquinas Industriales</option>
+          <option value="familiares">Máquinas Familiares</option>
+          <option value="bordadoras">Bordadoras y Sublimación</option>
+          <option value="corte">Corte Textil y Planchado</option>
+          <option value="repuestos">Repuestos y Accesorios</option>
+        </select>
+
+        <div class="buscador-select-custom" id="buscador-select-custom">
+          <button type="button" class="buscador-select-trigger" id="btn-select-buscador" aria-haspopup="listbox" aria-expanded="false" aria-label="Filtrar por categoría">
+            <span id="texto-select-buscador">Todas las categorías</span>
+            <span class="flecha">▾</span>
+          </button>
+
+          <ul class="buscador-select-menu" id="menu-select-buscador" role="listbox">
+            <li><button type="button" class="buscador-opcion activo" data-value="todas" role="option" aria-selected="true">Todas las categorías</button></li>
+            <li><button type="button" class="buscador-opcion" data-value="industriales" role="option" aria-selected="false">Máquinas Industriales</button></li>
+            <li><button type="button" class="buscador-opcion" data-value="familiares" role="option" aria-selected="false">Máquinas Familiares</button></li>
+            <li><button type="button" class="buscador-opcion" data-value="corte" role="option" aria-selected="false">Cortadoras y Planchas</button></li>
+            <li><button type="button" class="buscador-opcion" data-value="repuestos" role="option" aria-selected="false">Repuestos y Accesorios</button></li>
+          </ul>
+        </div>
+
+        <input type="text" id="input-buscador" aria-label="Buscar producto o referencia" placeholder="Buscar máquina, referencia, cuchilla, bobina...">
+        <button id="btn-buscar" aria-label="Buscar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+
+      <button type="button" id="btn-abrir-chatbot" class="btn-asesor-header" aria-expanded="false" aria-controls="chatbot-ventana">
+        <span class="pulso-verde"></span>
+        <div>
+          <small>¿Necesitas ayuda?</small>
+          <strong>Asesor en Línea</strong>
+        </div>
+      </button>
+    </div>
+  </header>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav class="navbar" id="navbar-principal">
+    <div class="contenedor navbar-contenido">
+      <div class="menu-categorias-wrapper">
+        <button class="btn-categorias" id="btn-toggle-categorias">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          Categorías
+          <span class="flecha">▾</span>
+        </button>
+        <ul class="dropdown-categorias" id="dropdown-categorias">
+          <li><a href="#catalogo" data-cat="todas">Ver Todo el Catálogo</a></li>
+          <li><a href="#catalogo" data-cat="industriales">Máquinas Industriales</a></li>
+          <li><a href="#catalogo" data-cat="familiares">Máquinas Familiares</a></li>
+          <li><a href="#catalogo" data-cat="corte">Cortadoras y Planchas</a></li>
+          <li><a href="#catalogo" data-cat="repuestos">Repuestos y Accesorios</a></li>
+        </ul>
+      </div>
+
+      <button type="button" class="btn-menu-movil" id="btn-menu-movil" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú de navegación">
+        <span class="hamburguesa-barras" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span class="btn-menu-movil-texto">Menú</span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#" id="link-inicio" class="activo">Inicio</a></li>
+        <li><a href="#catalogo" data-cat="industriales">Línea Industrial</a></li>
+        <li><a href="#catalogo" data-cat="repuestos">Repuestos</a></li>
+        <li><a href="#repuestos-domicilio" id="link-repuestos-domicilio">Repuestos a Domicilio</a></li>
+        <li><a href="#nosotros" id="link-nosotros">Nosotros</a></li>
+        <li><a href="#footer-contacto">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="scroll-progreso-barra" id="scroll-progreso-barra" aria-hidden="true"></div>
+  </nav>
+
+  <!-- =========================================
+       VISTA 1: INICIO (HERO + CATEGORÍAS + CATÁLOGO)
+  ========================================= -->
+  <div id="vista-inicio">
+    <section class="hero-seccion">
+      <div class="contenedor hero-grid">
+        <div class="hero-banner" id="hero-banner">
+          <div class="hero-brillo" id="hero-brillo"></div>
+          <div class="hero-contenido-interno">
+            <div class="hero-etiqueta hero-stagger" style="--stagger: 0;">
+              <span class="punto-dorado"></span> 55 AÑOS DE TRAYECTORIA TEXTIL
+            </div>
+            <h1 class="hero-stagger" style="--stagger: 1;">Maquinaria Industrial, Familiar y Amplio Catálogo de Repuestos</h1>
+            <p class="hero-stagger" style="--stagger: 2;">Planas, fileteadoras, collarines y más de 100 referencias en repuestos compatibles listos para despacho inmediato en toda Colombia.</p>
+            <div class="hero-botones hero-stagger" style="--stagger: 3;">
+              <a href="#catalogo" class="btn-dorado btn-brillo-sutil">Explorar Catálogo</a>
+              <a href="#repuestos-domicilio" id="btn-hero-repuestos-domicilio" class="btn-borde-blanco">Pedir Repuestos a Domicilio</a>
+            </div>
+
+            <div class="hero-stats hero-stagger" style="--stagger: 4;">
+              <div class="stat-item">
+                <strong>55 Años</strong>
+                <span>Experiencia y respaldo</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <strong>+100</strong>
+                <span>Repuestos Originales</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <strong>Servicio</strong>
+                <span>Técnico Especializado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCESOS VISUALES POR CATEGORÍA -->
+    <section class="categorias-visuales-seccion">
+      <div class="contenedor">
+        <div class="categorias-visuales-grid" id="categorias-visuales-grid">
+          <button class="cat-tile activo revelar" style="--delay: 0ms;" data-cat-tile="todas">
+            <div class="cat-tile-icono">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <span>Todo el Catálogo</span>
+          </button>
+
+          <button class="cat-tile revelar" style="--delay: 55ms;" data-cat-tile="industriales">
+            <div class="cat-tile-icono">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18h18M5 18v-5a2 2 0 0 1 2-2h7V7a2 2 0 0 1 2-2h3v13"/><circle cx="17" cy="9" r="1"/></svg>
+            </div>
+            <span>Industriales</span>
+          </button>
+
+          <button class="cat-tile revelar" style="--delay: 110ms;" data-cat-tile="familiares">
+            <div class="cat-tile-icono">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19h16M6 19v-6a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v6"/><path d="M12 10V6m-2 0h4"/></svg>
+            </div>
+            <span>Familiares</span>
+          </button>
+
+          <button class="cat-tile revelar" style="--delay: 165ms;" data-cat-tile="bordadoras">
+            <div class="cat-tile-icono">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2"/></svg>
+            </div>
+            <span>Bordadoras</span>
+          </button>
+
+          <button class="cat-tile revelar" style="--delay: 220ms;" data-cat-tile="corte">
+            <div class="cat-tile-icono">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </div>
+            <span>Corte y Vapor</span>
+          </button>
+
+          <button class="cat-tile revelar" style="--delay: 275ms;" data-cat-tile="repuestos">
+            <div class="cat-tile-icono">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <span>Repuestos</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO DE PRODUCTOS -->
+    <main id="catalogo" class="catalogo-seccion">
+      <div class="contenedor">
+        <div class="catalogo-header revelar">
+          <div>
+            <h2 class="titulo-seccion">Catálogo de Productos</h2>
+            <p class="subtitulo-seccion" id="contador-resultados">Mostrando todos los productos disponibles</p>
+          </div>
+
+          <div class="tabs-filtro" id="tabs-filtro">
+            <button class="tab-btn activo" data-tab="todos">Todos</button>
+            <button class="tab-btn" data-tab="destacados">Destacados</button>
+            <button class="tab-btn" data-tab="repuestos">Solo Repuestos</button>
+          </div>
+        </div>
+
+        <div class="productos-grid" id="productos-grid"></div>
+
+        <div class="sin-resultados oculto" id="sin-resultados">
+          <p>No encontramos productos que coincidan con tu búsqueda.</p>
+          <button id="btn-limpiar-filtros" class="btn-dorado btn-brillo-sutil">Ver todos los productos</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- =========================================
+       VISTA 2: VENTANA INDEPENDIENTE REPUESTOS A DOMICILIO
+  ========================================= -->
+  <section id="vista-repuestos-domicilio" class="nosotros-seccion oculto">
+    <div class="nosotros-banner">
+      <div class="contenedor">
+        <h1>Repuestos e Insumos a Domicilio</h1>
+        <p>Solicita los repuestos, agujas, bobinas, cuchillas o accesorios que necesita tu máquina o taller en Neiva y recíbelos directamente en tu dirección.</p>
+      </div>
+    </div>
+
+    <div class="nosotros-contenido-wrapper">
+      <div class="contenedor">
+        <div class="agendar-servicio-box revelar visible" style="margin-top: 0;">
+          <div class="agendar-servicio-header">
+            <h2>Formulario de Pedido a Domicilio en Neiva</h2>
+            <p>Completa los datos de tu máquina y la lista de repuestos; confirmamos disponibilidad de inmediato por WhatsApp.</p>
+          </div>
+
+          <div style="background: rgba(212, 175, 55, 0.14); border: 1px solid rgba(212, 175, 55, 0.5); border-radius: 12px; padding: 14px 16px; margin-bottom: 18px; color: #F4F4F5; font-size: 0.9rem; line-height: 1.55;">
+            <strong style="color: #F0D27A; display: block; margin-bottom: 4px;">💳 Condiciones de pago y entrega:</strong>
+            • <strong>Repuestos e insumos:</strong> Se cancelan <strong>por adelantado</strong> (Nequi, Daviplata, Transferencia o PSE) una vez confirmemos disponibilidad y cotización por WhatsApp.<br>
+            • <strong>Valor del domicilio:</strong> Se paga <strong>al llegar a tu dirección</strong> (contra entrega al domiciliario).
+          </div>
+
+          <form id="form-repuestos-domicilio" class="agendar-form">
+            <div class="agendar-grid">
+              <div class="campo-grupo">
+                <input type="text" id="rd-nombre" aria-label="Tu nombre o taller" placeholder="Tu nombre o nombre del taller *" required>
+              </div>
+
+              <div class="campo-grupo">
+                <select id="rd-maquina" aria-label="Tipo de máquina" required>
+                  <option value="Plana Industrial">Máquina: Plana Industrial</option>
+                  <option value="Fileteadora / Overlock">Máquina: Fileteadora / Overlock</option>
+                  <option value="Collarín / Recubridora">Máquina: Collarín / Recubridora</option>
+                  <option value="Máquina Familiar">Máquina: Familiar</option>
+                  <option value="Bordadora / Estampadora">Máquina: Bordadora / Estampadora</option>
+                  <option value="Cortadora / Plancha a Vapor">Máquina: Cortadora / Plancha a Vapor</option>
+                  <option value="Varias máquinas / Taller">Máquina: Varias máquinas / Taller</option>
+                </select>
+              </div>
+
+              <div class="campo-grupo">
+                <input type="text" id="rd-marca" aria-label="Marca y referencia de la máquina" placeholder="Marca y referencia (ej. Kingter KT-D3A, Jontex, Singer)">
+              </div>
+
+              <div class="campo-grupo">
+                <select id="rd-pago" aria-label="Medio de pago adelantado" required>
+                  <option value="Nequi (Pago adelantado)">Pago repuestos: Nequi (Adelantado)</option>
+                  <option value="Daviplata (Pago adelantado)">Pago repuestos: Daviplata (Adelantado)</option>
+                  <option value="Transferencia Bancolombia (Pago adelantado)">Pago repuestos: Transferencia Bancolombia</option>
+                  <option value="Débito PSE (Pago adelantado)">Pago repuestos: Débito PSE</option>
+                </select>
+              </div>
+
+              <div class="campo-grupo campo-completo">
+                <input type="text" id="rd-direccion" aria-label="Dirección de entrega y barrio" placeholder="Dirección completa y barrio en Neiva para el domicilio *" required>
+              </div>
+
+              <div class="campo-grupo campo-completo">
+                <textarea id="rd-repuestos" rows="3" aria-label="Lista de repuestos requeridos" placeholder="Especifica los repuestos o insumos y cantidades (ej. 2 cajas bobina plana, 1 paquete agujas DBx1 #14, cuchilla superior, aceite) *" required></textarea>
+              </div>
+            </div>
+
+            <div class="agendar-footer">
+              <small>🛵 Domicilios en Neiva: Lun - Sáb de 8:30 AM a 5:30 PM • Domicilio se paga al recibir</small>
+              <button type="submit" class="btn-dorado btn-brillo-sutil btn-agendar-wa">
+                Pedir Repuestos por WhatsApp ↗
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       VISTA 3: VENTANA INDEPENDIENTE NOSOTROS + SERVICIO TÉCNICO
+  ========================================= -->
+  <section id="nosotros" class="nosotros-seccion oculto">
+    <div class="nosotros-banner">
+      <div class="contenedor">
+        <h1>Sobre Nosotros</h1>
+        <p>La Puntada es una empresa especializada en el sector de confección, dedicada a la venta, reparación y servicio técnico de máquinas de coser familiares e industriales.</p>
+      </div>
+    </div>
+
+    <div class="nosotros-contenido-wrapper">
+      <div class="contenedor">
+        <div class="nosotros-grid">
+          <article class="nosotros-col revelar" style="--delay: 0ms;">
+            <h2>Nuestra Misión</h2>
+            <p>
+              Somos una empresa familiar dedicada a la comercialización de maquinaria para confección, repuestos, insumos y prestación de servicio técnico especializado. Atendemos las necesidades de emprendedores, talleres, microempresas e industrias del sector textil, ofreciendo productos de calidad, asesoría personalizada y soluciones confiables que contribuyen al crecimiento y fortalecimiento de sus negocios. Trabajamos con responsabilidad, compromiso e innovación, para generar relaciones de confianza y aportar el desarrollo del sector de la confección en nuestra región.
+            </p>
+          </article>
+
+          <article class="nosotros-col revelar" style="--delay: 140ms;">
+            <h2>Nuestra Visión</h2>
+            <p>
+              Para el año 2032, será una empresa sólida, organizada y reconocida como líder en la ciudad de Neiva y sus alrededores en la comercialización de maquinaria para confección, repuestos e insumos. Nos destacaremos por ofrecer la mayor variedad de repuestos, precios competitivos, productos de calidad y un servicio excepcional que genere confianza y fidelización en nuestros clientes. Con una estructura organizacional fortalecida, procesos eficientes y un equipo comprometido, contribuiremos al crecimiento del sector textil y al desarrollo de emprendedores, talleres y empresas de confección de la región.
+            </p>
+          </article>
+        </div>
+
+        <div class="servicios-bloque">
+          <div class="servicios-encabezado revelar" style="--delay: 0ms;">
+            <h2>Nuestros Servicios</h2>
+            <p>Acompañamos cada etapa de tu producción textil con respaldo técnico certificado y atención cercana. Toca un servicio para agendarlo abajo.</p>
+          </div>
+
+          <div class="servicios-lista">
+            <article class="servicio-item revelar" style="--delay: 0ms;" data-seleccionar-servicio="Servicio Técnico (Reparación)">
+              <div class="servicio-medallon-wrap" aria-hidden="true">
+                <div class="servicio-medallon">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                    <path d="m3 3 7.5 7.5"/>
+                    <path d="m14.5 14.5 6.5 6.5"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="servicio-tarjeta">
+                <div class="servicio-tarjeta-top">
+                  <span class="servicio-num">01</span>
+                  <div class="servicio-titulo-grupo">
+                    <h3>SERVICIO TÉCNICO</h3>
+                    <span class="servicio-linea-detalle"></span>
+                  </div>
+                </div>
+                <p>Reparación y mantenimiento de máquinas de coser familiares e industriales. Diagnóstico preciso y soluciones efectivas para un óptimo funcionamiento.</p>
+                <span class="servicio-cta-inline">Solicitar reparación ↓</span>
+              </div>
+            </article>
+
+            <article class="servicio-item revelar" style="--delay: 90ms;" data-seleccionar-servicio="Mantenimiento Preventivo">
+              <div class="servicio-medallon-wrap" aria-hidden="true">
+                <div class="servicio-medallon">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <polyline points="9 12 11 14 15 10"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="servicio-tarjeta">
+                <div class="servicio-tarjeta-top">
+                  <span class="servicio-num">02</span>
+                  <div class="servicio-titulo-grupo">
+                    <h3>MANTENIMIENTO PREVENTIVO</h3>
+                    <span class="servicio-linea-detalle"></span>
+                  </div>
+                </div>
+                <p>Limpieza, lubricación y ajuste de tu máquina para prevenir fallas, prolongar su vida útil y garantizar la mejor calidad de costura.</p>
+                <span class="servicio-cta-inline">Agendar mantenimiento ↓</span>
+              </div>
+            </article>
+
+            <article class="servicio-item revelar" style="--delay: 180ms;" data-seleccionar-servicio="Instalación y Calibración">
+              <div class="servicio-medallon-wrap" aria-hidden="true">
+                <div class="servicio-medallon">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="servicio-tarjeta">
+                <div class="servicio-tarjeta-top">
+                  <span class="servicio-num">03</span>
+                  <div class="servicio-titulo-grupo">
+                    <h3>INSTALACIÓN Y CALIBRACIÓN</h3>
+                    <span class="servicio-linea-detalle"></span>
+                  </div>
+                </div>
+                <p>Instalación de máquinas y motores, además de calibración y ajustes profesionales para asegurar el mejor desempeño desde el primer día.</p>
+                <span class="servicio-cta-inline">Solicitar calibración ↓</span>
+              </div>
+            </article>
+
+            <article class="servicio-item revelar" style="--delay: 270ms;" data-seleccionar-servicio="Asesoría Personalizada">
+              <div class="servicio-medallon-wrap" aria-hidden="true">
+                <div class="servicio-medallon">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                    <circle cx="9" cy="12" r="1" fill="currentColor"/>
+                    <circle cx="12.5" cy="12" r="1" fill="currentColor"/>
+                    <circle cx="16" cy="12" r="1" fill="currentColor"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="servicio-tarjeta">
+                <div class="servicio-tarjeta-top">
+                  <span class="servicio-num">04</span>
+                  <div class="servicio-titulo-grupo">
+                    <h3>ASESORÍA PERSONALIZADA</h3>
+                    <span class="servicio-linea-detalle"></span>
+                  </div>
+                </div>
+                <p>Te orientamos en la elección de máquinas, repuestos e insumos adecuados para tu negocio. Atención cercana y soluciones a la medida.</p>
+                <span class="servicio-cta-inline">Pedir asesoría ↓</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- AGENDAMIENTO DE SERVICIO TÉCNICO (SOLO EN NOSOTROS) -->
+        <div id="agendar-servicio" class="agendar-servicio-box revelar" style="--delay: 120ms;">
+          <div class="agendar-servicio-header">
+            <h2>Agenda tu Servicio Técnico o Mantenimiento</h2>
+            <p>Completa los datos de tu máquina y envía tu solicitud directamente a nuestro taller en Neiva por WhatsApp.</p>
+          </div>
+
+          <form id="form-servicio-tecnico" class="agendar-form">
+            <div class="agendar-grid">
+              <div class="campo-grupo">
+                <input type="text" id="st-nombre" aria-label="Tu nombre o taller" placeholder="Tu nombre o nombre del taller *" required>
+              </div>
+
+              <div class="campo-grupo">
+                <select id="st-servicio" aria-label="Tipo de servicio" required>
+                  <option value="Servicio Técnico (Reparación)">Servicio: Reparación / Servicio Técnico</option>
+                  <option value="Mantenimiento Preventivo">Servicio: Mantenimiento Preventivo</option>
+                  <option value="Instalación y Calibración">Servicio: Instalación y Calibración</option>
+                  <option value="Asesoría Personalizada">Servicio: Asesoría Personalizada</option>
+                </select>
+              </div>
+
+              <div class="campo-grupo">
+                <select id="st-maquina" aria-label="Tipo de máquina" required>
+                  <option value="Plana Industrial">Máquina: Plana Industrial</option>
+                  <option value="Fileteadora / Overlock">Máquina: Fileteadora / Overlock</option>
+                  <option value="Collarín / Recubridora">Máquina: Collarín / Recubridora</option>
+                  <option value="Máquina Familiar">Máquina: Familiar</option>
+                  <option value="Bordadora Computarizada">Máquina: Bordadora Computarizada</option>
+                  <option value="Cortadora / Plancha a Vapor">Máquina: Cortadora / Plancha a Vapor</option>
+                  <option value="Otra máquina textil">Máquina: Otra máquina textil</option>
+                </select>
+              </div>
+
+              <div class="campo-grupo">
+                <input type="text" id="st-marca" aria-label="Marca y referencia" placeholder="Marca y referencia (ej. Jack F4, Juki, Singer)">
+              </div>
+
+              <div class="campo-grupo campo-completo">
+                <select id="st-modalidad" aria-label="Modalidad de atención" required>
+                  <option value="Llevar máquina al taller (Cra. 2 # 9-10 Centro, Neiva)">Modalidad: Llevar máquina al taller (Cra. 2 # 9-10 Centro, Neiva)</option>
+                  <option value="Solicitar visita técnica a domicilio en Neiva">Modalidad: Solicitar visita técnica a domicilio en Neiva</option>
+                </select>
+              </div>
+
+              <div class="campo-grupo campo-completo">
+                <textarea id="st-detalle" rows="3" aria-label="Descripción de la falla o trabajo" placeholder="Describe la falla o mantenimiento requerido (ej. salta puntada, ruido en el garfio, limpieza general) *" required></textarea>
+              </div>
+            </div>
+
+            <div class="agendar-footer">
+              <small>🕒 Atención técnica: Lun - Sáb de 8:30 AM a 6:00 PM</small>
+              <button type="submit" class="btn-dorado btn-brillo-sutil btn-agendar-wa">
+                Agendar por WhatsApp ↗
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRANJA DE MARCAS ALIADAS -->
+  <section class="marcas-seccion">
+    <div class="marcas-logo-fondo" aria-hidden="true">
+      <img src="img/logo_la_puntada.jpg" alt="">
+    </div>
+
+    <div class="contenedor marcas-contenido">
+      <p class="marcas-titulo revelar">COMPATIBILIDAD Y RESPALDO EN MARCAS LÍDERES</p>
+
+      <div class="marcas-grid">
+        <div class="marca-card revelar" style="--delay: 0ms;" title="Kingter">
+          <svg viewBox="0 0 180 54" width="136" height="42" role="img" aria-label="Logo Kingter">
+            <polygon points="16,12 24,22 32,10 40,22 48,12 45,30 19,30" fill="#D4AF37"/>
+            <rect x="19" y="33" width="26" height="3.5" rx="1.5" fill="#0B3B8C"/>
+            <text x="56" y="33" fill="#0B3B8C" font-family="Montserrat, sans-serif" font-weight="900" font-size="21" letter-spacing="0.8">KINGTER</text>
+          </svg>
+          <span>KINGTER</span>
+        </div>
+
+        <div class="marca-card revelar" style="--delay: 55ms;" title="Jontex">
+          <svg viewBox="0 0 180 54" width="136" height="42" role="img" aria-label="Logo Jontex">
+            <circle cx="24" cy="27" r="13" fill="none" stroke="#D9232E" stroke-width="3.2"/>
+            <path d="M16 27 H32 M24 19 V35" stroke="#111827" stroke-width="2.4" stroke-linecap="round"/>
+            <text x="45" y="34" fill="#111827" font-family="Montserrat, sans-serif" font-weight="900" font-style="italic" font-size="23" letter-spacing="0.8">JONTEX</text>
+          </svg>
+          <span>JONTEX</span>
+        </div>
+
+        <div class="marca-card revelar" style="--delay: 110ms;" title="Jack">
+          <svg viewBox="0 0 180 54" width="136" height="42" role="img" aria-label="Logo Jack">
+            <rect x="14" y="10" width="152" height="34" rx="6" fill="#E31E24"/>
+            <polygon points="26,35 35,17 44,35 39,35 35,26 31,35" fill="#FFFFFF"/>
+            <text x="52" y="35" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-weight="900" font-style="italic" font-size="25" letter-spacing="2.2">JACK</text>
+          </svg>
+          <span>JACK</span>
+        </div>
+
+        <div class="marca-card revelar" style="--delay: 165ms;" title="Juki">
+          <svg viewBox="0 0 180 54" width="136" height="42" role="img" aria-label="Logo Juki">
+            <text x="90" y="36" text-anchor="middle" fill="#0047AB" font-family="Montserrat, sans-serif" font-weight="900" font-size="31" letter-spacing="3.5">JUKI</text>
+            <rect x="42" y="41" width="96" height="3" rx="1.5" fill="#0047AB"/>
+          </svg>
+          <span>JUKI</span>
+        </div>
+
+        <div class="marca-card revelar" style="--delay: 220ms;" title="Singer">
+          <svg viewBox="0 0 180 54" width="136" height="42" role="img" aria-label="Logo Singer">
+            <rect x="14" y="12" width="28" height="30" rx="6" fill="#E11D48"/>
+            <text x="28" y="35" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-weight="900" font-size="23">S</text>
+            <text x="50" y="34" fill="#18181B" font-family="Montserrat, sans-serif" font-weight="900" font-size="22" letter-spacing="1.4">SINGER</text>
+          </svg>
+          <span>SINGER</span>
+        </div>
+
+        <div class="marca-card revelar" style="--delay: 275ms;" title="Kansew">
+          <svg viewBox="0 0 180 54" width="136" height="42" role="img" aria-label="Logo Kansew">
+            <polygon points="14,13 36,13 28,41 14,41" fill="#DC2626"/>
+            <polygon points="25,13 42,13 34,41 25,41" fill="#18181B"/>
+            <text x="48" y="34" fill="#18181B" font-family="Montserrat, sans-serif" font-weight="900" font-size="21" letter-spacing="0.8">KANSEW</text>
+          </svg>
+          <span>KANSEW</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL DE VISTA RÁPIDA -->
+  <div class="modal-overlay oculto" id="modal-producto">
+    <div class="modal-contenido">
+      <button class="modal-cerrar" id="btn-cerrar-modal" aria-label="Cerrar">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-img-box">
+          <img id="modal-img" src="" alt="">
+        </div>
+        <div class="modal-detalles">
+          <span class="modal-cat" id="modal-cat"></span>
+          <h3 id="modal-titulo"></h3>
+          <span class="modal-sku" id="modal-sku"></span>
+          <div class="modal-precios">
+            <span class="precio-actual" id="modal-precio"></span>
+            <span class="precio-anterior oculto" id="modal-precio-ant"></span>
+          </div>
+          <p class="modal-desc" id="modal-desc"></p>
+          <ul class="modal-specs" id="modal-specs"></ul>
+          <a id="modal-btn-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-card btn-modal-wa">
+            Cotizar este producto por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHATBOT -->
+  <aside id="chatbot-ventana" class="chatbot-ventana oculto" role="dialog" aria-label="Asesor Virtual La Puntada">
+    <div class="chatbot-header">
+      <div class="chatbot-perfil">
+        <div class="chatbot-avatar">
+          <img src="img/logo_la_puntada.jpg" alt="Asesor La Puntada">
+          <span class="chatbot-estado-punto"></span>
+        </div>
+        <div>
+          <strong>Asesor Virtual La Puntada</strong>
+          <small>En línea • Respuesta inmediata</small>
+        </div>
+      </div>
+      <button type="button" id="btn-cerrar-chatbot" class="chatbot-cerrar" aria-label="Cerrar chat">&times;</button>
+    </div>
+
+    <div class="chatbot-mensajes" id="chatbot-mensajes"></div>
+
+    <div class="chatbot-sugerencias" id="chatbot-sugerencias">
+      <button type="button" class="chip-sugerencia" data-pregunta="Quiero cotizar una máquina">🧵 Cotizar máquina</button>
+      <button type="button" class="chip-sugerencia" data-pregunta="Quiero pedir repuestos a domicilio">🛵 Repuestos a domicilio</button>
+      <button type="button" class="chip-sugerencia" data-pregunta="Necesito servicio técnico o mantenimiento">🛠️ Servicio técnico</button>
+      <button type="button" class="chip-sugerencia" data-pregunta="¿Dónde están ubicados y qué horario tienen?">📍 Ubicación</button>
+    </div>
+
+    <form class="chatbot-form" id="chatbot-form">
+      <input type="text" id="chatbot-input" aria-label="Escribe tu consulta" placeholder="Escribe tu duda..." autocomplete="off" required>
+      <button type="submit" aria-label="Enviar mensaje">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </form>
+  </aside>
+
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <button type="button" id="btn-subir-arriba" class="btn-subir-arriba" aria-label="Volver arriba" title="Volver arriba">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/573204074828?text=Hola%20La%20Puntada,%20me%20gustaría%20hacer%20una%20cotización." target="_blank" rel="noopener noreferrer" class="whatsapp-flotante" title="Chatear por WhatsApp (+57 320 407 4828)">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <!-- AVISO DE COOKIES Y PRIVACIDAD -->
+  <div id="banner-cookies" style="display:none; position:fixed; bottom:16px; left:16px; right:16px; max-width:680px; margin:0 auto; background:#18181B; color:#F4F4F5; border:1px solid rgba(212,175,55,0.45); border-radius:14px; padding:14px 18px; z-index:9999; box-shadow:0 12px 30px rgba(0,0,0,0.35); font-size:0.85rem; line-height:1.45; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;">
+    <p style="margin:0; flex:1 1 380px;">
+      Usamos cookies técnicas de terceros (Google Maps) para mejorar tu experiencia. Al enviar solicitudes por WhatsApp aceptas nuestra <strong style="color:#F0D27A;">Política de Tratamiento de Datos (Ley 1581)</strong>.
+    </p>
+    <button type="button" id="btn-aceptar-cookies" style="background:#D4AF37; color:#111827; border:none; border-radius:8px; padding:8px 16px; font-weight:700; cursor:pointer; white-space:nowrap;">
+      Aceptar
+    </button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footer-contacto" class="footer">
+    <div class="contenedor footer-grid">
+      <div class="footer-col revelar" style="--delay: 0ms;">
+        <div class="footer-marca-box">
+          <div class="logo-medallon logo-medallon-footer">
+            <img src="img/logo_la_puntada.jpg" alt="Logo La Puntada - 55 años">
+          </div>
+          <div class="logo-texto">
+            <span class="marca">LA PUNTADA</span>
+            <span class="submarca">55 AÑOS • TODO EN MÁQUINA DE COSER</span>
+          </div>
+        </div>
+        <p>Soluciones integrales en maquinaria de confección industrial, familiar, cortadoras y repuestos de alta calidad con despacho a nivel nacional.</p>
+
+        <div class="redes-sociales-box">
+          <span class="redes-titulo">Síguenos en nuestras redes:</span>
+          <div class="redes-sociales">
+            <a href="https://www.facebook.com/incoser.neiva" target="_blank" rel="noopener noreferrer" class="red-social-btn" aria-label="Facebook La Puntada" title="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/la_puntada_neiva/" target="_blank" rel="noopener noreferrer" class="red-social-btn" aria-label="Instagram La Puntada" title="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@la_puntada_neiva" target="_blank" rel="noopener noreferrer" class="red-social-btn" aria-label="TikTok La Puntada" title="TikTok">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col revelar" style="--delay: 110ms;">
+        <h4>Atención al Cliente</h4>
+        <ul class="footer-contacto-lista">
+          <li>📍 Carrera 2 # 9-10 Centro | Neiva, Huila</li>
+          <li><a href="https://wa.me/573204074828" target="_blank" rel="noopener noreferrer">📞 (+57) 320 407 4828</a></li>
+          <li><a href="mailto:lapuntadaneiva@gmail.com">✉️ lapuntadaneiva@gmail.com</a></li>
+          <li>🕒 Lun - Sáb: 8:30 AM - 6:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-col revelar" style="--delay: 220ms;">
+        <h4>Nuestra Ubicación</h4>
+        <div class="mapa-contenedor">
+          <iframe
+            src="https://www.google.com/maps?q=La+Puntada,+Cra.+2+%239-10,+Neiva,+Huila&hl=es&z=17&output=embed"
+            width="100%"
+            height="185"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            title="Ubicación La Puntada Neiva">
+          </iframe>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=La+Puntada+Cra.+2+%239-10+Neiva+Huila" target="_blank" rel="noopener noreferrer" class="btn-abrir-mapa">
+          Cómo llegar en Google Maps ↗
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="contenedor">
+        <p>&copy; 2026 La Puntada — 55 Años. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    // 1. Selector del Buscador
+    (function () {
+      const selectNativo = document.getElementById('select-categoria-buscador');
+      const wrapper = document.getElementById('buscador-select-custom');
+      const trigger = document.getElementById('btn-select-buscador');
+      const textoActual = document.getElementById('texto-select-buscador');
+      const menu = document.getElementById('menu-select-buscador');
+      const opciones = menu ? Array.from(menu.querySelectorAll('.buscador-opcion')) : [];
+      if (!selectNativo || !wrapper || !trigger || !textoActual || !menu) return;
+
+      function abrirMenu(abrir) {
+        const estado = typeof abrir === 'boolean' ? abrir : !menu.classList.contains('abierto');
+        menu.classList.toggle('abierto', estado);
+        trigger.setAttribute('aria-expanded', String(estado));
+      }
+
+      function sincronizarVista(valor) {
+        const opcion = opciones.find((btn) => btn.dataset.value === valor) || opciones[0];
+        if (!opcion) return;
+        textoActual.textContent = opcion.textContent;
+        opciones.forEach((btn) => {
+          const activa = btn === opcion;
+          btn.classList.toggle('activo', activa);
+          btn.setAttribute('aria-selected', String(activa));
+        });
+      }
+
+      trigger.addEventListener('click', (e) => { e.stopPropagation(); abrirMenu(); });
+      opciones.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectNativo.value = btn.dataset.value;
+          sincronizarVista(btn.dataset.value);
+          abrirMenu(false);
+          selectNativo.dispatchEvent(new Event('change', { bubbles: true }));
+        });
+      });
+      selectNativo.addEventListener('change', () => sincronizarVista(selectNativo.value));
+      document.addEventListener('click', (e) => { if (!wrapper.contains(e.target)) abrirMenu(false); });
+      sincronizarVista(selectNativo.value);
+    })();
+
+    // 2. Desplazamiento Suave
+    window.scrollSuaveElemento = function (elemento, offsetExtra = 18) {
+      if (!elemento) return;
+      const navbar = document.getElementById('navbar-principal');
+      const alturaNav = navbar ? navbar.offsetHeight : 0;
+      const top = elemento.getBoundingClientRect().top + window.scrollY - alturaNav - offsetExtra;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+    };
+
+    // 3. Pantalla de Bienvenida
+    (function () {
+      const splash = document.getElementById('splash-intro');
+      const etapaMaquina = document.getElementById('splash-etapa-maquina');
+      const etapaLogo = document.getElementById('splash-etapa-logo');
+      let salidaIniciada = false;
+
+      if (!splash) {
+        document.body.classList.remove('splash-activo');
+        document.body.classList.add('pagina-lista');
+        return;
+      }
+
+      function salir() {
+        if (salidaIniciada) return;
+        salidaIniciada = true;
+        splash.classList.add('expandir');
+        document.body.classList.remove('splash-activo');
+        document.body.classList.add('pagina-lista');
+        setTimeout(() => splash.classList.add('oculto'), 700);
+      }
+
+      setTimeout(() => {
+        if (etapaMaquina) { etapaMaquina.classList.add('difuminar'); etapaMaquina.classList.remove('activa'); }
+        if (etapaLogo) setTimeout(() => etapaLogo.classList.add('activa'), 180);
+        setTimeout(salir, 1800);
+      }, 1700);
+      setTimeout(salir, 4200);
+    })();
+
+    // 4. Controlador de Vistas Independientes (Inicio / Repuestos a Domicilio / Nosotros)
+    (function () {
+      const vistaInicio = document.getElementById('vista-inicio');
+      const vistaRepuestosDomicilio = document.getElementById('vista-repuestos-domicilio');
+      const vistaNosotros = document.getElementById('nosotros');
+
+      const linkInicio = document.getElementById('link-inicio');
+      const logoInicio = document.getElementById('logo-inicio');
+      const linkRepuestosDomicilio = document.getElementById('link-repuestos-domicilio');
+      const btnHeroRepuestosDomicilio = document.getElementById('btn-hero-repuestos-domicilio');
+      const linkNosotros = document.getElementById('link-nosotros');
+      const btnBuscar = document.getElementById('btn-buscar');
+
+      const btnMenuMovil = document.getElementById('btn-menu-movil');
+      const navLinks = document.getElementById('nav-links');
+
+      function alternarMenuMovil(forzar) {
+        if (!btnMenuMovil || !navLinks) return;
+        const abrir = typeof forzar === 'boolean' ? forzar : !navLinks.classList.contains('abierto');
+        navLinks.classList.toggle('abierto', abrir);
+        btnMenuMovil.classList.toggle('activo', abrir);
+        btnMenuMovil.setAttribute('aria-expanded', String(abrir));
+      }
+
+      if (btnMenuMovil && navLinks) {
+        btnMenuMovil.addEventListener('click', (e) => { e.stopPropagation(); alternarMenuMovil(); });
+        navLinks.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => alternarMenuMovil(false)));
+        document.addEventListener('click', (e) => {
+          if (!navLinks.contains(e.target) && !btnMenuMovil.contains(e.target)) alternarMenuMovil(false);
+        });
+      }
+
+      function limpiarActivosNav() {
+        linkInicio?.classList.remove('activo');
+        linkRepuestosDomicilio?.classList.remove('activo');
+        linkNosotros?.classList.remove('activo');
+      }
+
+      window.mostrarInicio = function (subirArriba = true) {
+        vistaRepuestosDomicilio.classList.add('oculto');
+        vistaNosotros.classList.add('oculto');
+        vistaInicio.classList.remove('oculto');
+        limpiarActivosNav();
+        linkInicio?.classList.add('activo');
+        if (subirArriba) window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      window.mostrarRepuestosDomicilio = function () {
+        vistaInicio.classList.add('oculto');
+        vistaNosotros.classList.add('oculto');
+        vistaRepuestosDomicilio.classList.remove('oculto');
+        limpiarActivosNav();
+        linkRepuestosDomicilio?.classList.add('activo');
+        vistaRepuestosDomicilio.querySelectorAll('.revelar').forEach((el) => el.classList.add('visible'));
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      window.mostrarNosotros = function (irAServicio = false) {
+        vistaInicio.classList.add('oculto');
+        vistaRepuestosDomicilio.classList.add('oculto');
+        vistaNosotros.classList.remove('oculto');
+        limpiarActivosNav();
+        linkNosotros?.classList.add('activo');
+        vistaNosotros.querySelectorAll('.revelar').forEach((el) => el.classList.add('visible'));
+
+        if (irAServicio) {
+          setTimeout(() => window.scrollSuaveElemento(document.getElementById('agendar-servicio'), 18), 80);
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      };
+
+      linkInicio?.addEventListener('click', (e) => { e.preventDefault(); window.mostrarInicio(true); });
+      logoInicio?.addEventListener('click', (e) => { e.preventDefault(); window.mostrarInicio(true); });
+      linkRepuestosDomicilio?.addEventListener('click', (e) => { e.preventDefault(); window.mostrarRepuestosDomicilio(); });
+      btnHeroRepuestosDomicilio?.addEventListener('click', (e) => { e.preventDefault(); window.mostrarRepuestosDomicilio(); });
+      linkNosotros?.addEventListener('click', (e) => { e.preventDefault(); window.mostrarNosotros(false); });
+
+      document.querySelectorAll('[data-cat], #top-link-catalogo').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          window.mostrarInicio(false);
+          setTimeout(() => window.scrollSuaveElemento(document.getElementById('catalogo'), 18), 60);
+        });
+      });
+
+      btnBuscar?.addEventListener('click', () => {
+        window.mostrarInicio(false);
+        setTimeout(() => window.scrollSuaveElemento(document.getElementById('catalogo'), 18), 60);
+      });
+
+      document.querySelectorAll('[data-seleccionar-servicio]').forEach((card) => {
+        card.addEventListener('click', () => {
+          const select = document.getElementById('st-servicio');
+          if (select) select.value = card.dataset.seleccionarServicio;
+          window.scrollSuaveElemento(document.getElementById('agendar-servicio'), 18);
+        });
+      });
+
+      // Formulario Repuestos a Domicilio -> WhatsApp
+      const formRD = document.getElementById('form-repuestos-domicilio');
+      if (formRD) {
+        formRD.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nombre = document.getElementById('rd-nombre').value.trim();
+          const maquina = document.getElementById('rd-maquina').value;
+          const marca = document.getElementById('rd-marca').value.trim() || 'No especificada';
+          const pago = document.getElementById('rd-pago').value;
+          const direccion = document.getElementById('rd-direccion').value.trim();
+          const repuestos = document.getElementById('rd-repuestos').value.trim();
+
+          const mensaje =
+            `Hola La Puntada, quiero hacer un *PEDIDO DE REPUESTOS A DOMICILIO*:\n\n` +
+            `• *Cliente / Taller:* ${nombre}\n` +
+            `• *Máquina:* ${maquina}\n` +
+            `• *Marca / Ref:* ${marca}\n` +
+            `• *Repuestos solicitados:* ${repuestos}\n` +
+            `• *Dirección de entrega:* ${direccion}\n` +
+            `• *Medio de pago adelantado:* ${pago}\n\n` +
+            `_(Acepto pago adelantado de los repuestos y pago del domicilio al llegar a la dirección)_`;
+
+          window.open(`https://wa.me/573204074828?text=${encodeURIComponent(mensaje)}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // Formulario Servicio Técnico -> WhatsApp
+      const formST = document.getElementById('form-servicio-tecnico');
+      if (formST) {
+        formST.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nombre = document.getElementById('st-nombre').value.trim();
+          const servicio = document.getElementById('st-servicio').value;
+          const maquina = document.getElementById('st-maquina').value;
+          const marca = document.getElementById('st-marca').value.trim() || 'No especificada';
+          const modalidad = document.getElementById('st-modalidad').value;
+          const detalle = document.getElementById('st-detalle').value.trim();
+
+          const mensaje =
+            `Hola La Puntada, quiero agendar un *SERVICIO TÉCNICO*:\n\n` +
+            `• *Cliente / Taller:* ${nombre}\n` +
+            `• *Servicio:* ${servicio}\n` +
+            `• *Máquina:* ${maquina}\n` +
+            `• *Marca / Ref:* ${marca}\n` +
+            `• *Modalidad:* ${modalidad}\n` +
+            `• *Detalle:* ${detalle}`;
+
+          window.open(`https://wa.me/573204074828?text=${encodeURIComponent(mensaje)}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // 5. Chatbot Asesor Virtual
+      const btnAbrirChat = document.getElementById('btn-abrir-chatbot');
+      const btnCerrarChat = document.getElementById('btn-cerrar-chatbot');
+      const ventanaChat = document.getElementById('chatbot-ventana');
+      const mensajesChat = document.getElementById('chatbot-mensajes');
+      const formChat = document.getElementById('chatbot-form');
+      const inputChat = document.getElementById('chatbot-input');
+
+      function agregarMensaje(texto, tipo) {
+        if (!mensajesChat) return;
+        const div = document.createElement('div');
+        div.className = `msg-chat ${tipo}`;
+        if (tipo === 'usuario') {
+          div.textContent = texto;
+        } else {
+          div.innerHTML = texto;
+        }
+        mensajesChat.appendChild(div);
+        mensajesChat.scrollTop = mensajesChat.scrollHeight;
+      }
+
+      function responderBot(pregunta) {
+        const p = pregunta.toLowerCase();
+        if (p.includes('domicilio') || p.includes('repuesto')) {
+          agregarMensaje('Hacemos domicilios en Neiva. Los repuestos se pagan por adelantado y el domicilio lo pagas al llegar a tu dirección. <br><button type="button" onclick="document.getElementById(\'chatbot-ventana\').classList.add(\'oculto\'); window.mostrarRepuestosDomicilio();" style="background:none;border:none;padding:0;margin-top:4px;color:#D4AF37;font-weight:700;cursor:pointer;text-decoration:underline;">Abrir formulario de repuestos →</button>', 'bot');
+        } else if (p.includes('técnico') || p.includes('tecnico') || p.includes('mantenimiento')) {
+          agregarMensaje('Contamos con taller especializado en Neiva. <br><button type="button" onclick="document.getElementById(\'chatbot-ventana\').classList.add(\'oculto\'); window.mostrarNosotros(true);" style="background:none;border:none;padding:0;margin-top:4px;color:#D4AF37;font-weight:700;cursor:pointer;text-decoration:underline;">Agendar servicio técnico →</button>', 'bot');
+        } else if (p.includes('ubica') || p.includes('horario') || p.includes('dirección')) {
+          agregarMensaje('Estamos en <strong>Carrera 2 # 9-10 Centro, Neiva</strong>. Atendemos de Lunes a Sábado de 8:30 AM a 6:00 PM.', 'bot');
+        } else {
+          agregarMensaje('Con gusto te ayudamos con cotizaciones de maquinaria y repuestos. Escríbenos directo al WhatsApp <a href="https://wa.me/573204074828" target="_blank" rel="noopener noreferrer" style="color:#25D366;font-weight:700;">(+57) 320 407 4828</a>.', 'bot');
+        }
+      }
+
+      if (btnAbrirChat && ventanaChat) {
+        btnAbrirChat.addEventListener('click', () => {
+          ventanaChat.classList.toggle('oculto');
+          if (mensajesChat && mensajesChat.children.length === 0) {
+            agregarMensaje('¡Hola! Bienvenido a <strong>La Puntada</strong>. ¿En qué te podemos ayudar hoy?', 'bot');
+          }
+        });
+      }
+      btnCerrarChat?.addEventListener('click', () => ventanaChat.classList.add('oculto'));
+
+      document.querySelectorAll('.chip-sugerencia').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const q = chip.dataset.pregunta;
+          agregarMensaje(q, 'usuario');
+          setTimeout(() => responderBot(q), 300);
+        });
+      });
+
+      formChat?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const texto = inputChat.value.trim();
+        if (!texto) return;
+        agregarMensaje(texto, 'usuario');
+        inputChat.value = '';
+        setTimeout(() => responderBot(texto), 300);
+      });
+
+      // 6. Animaciones al hacer scroll y Botón Subir Arriba
+      const btnSubir = document.getElementById('btn-subir-arriba');
+      window.addEventListener('scroll', () => {
+        if (btnSubir) btnSubir.classList.toggle('visible', window.scrollY > 400);
+      });
+      btnSubir?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.revelar').forEach((el) => observer.observe(el));
+
+      // 7. Control del banner de cookies y blindaje de enlaces externos
+      document.querySelectorAll('a[target="_blank"]').forEach((a) => {
+        a.setAttribute('rel', 'noopener noreferrer');
+      });
+
+      const bannerCookies = document.getElementById('banner-cookies');
+      const btnAceptarCookies = document.getElementById('btn-aceptar-cookies');
+      if (bannerCookies && !localStorage.getItem('lp_cookies_ok')) {
+        bannerCookies.style.display = 'flex';
+      }
+      btnAceptarCookies?.addEventListener('click', () => {
+        localStorage.setItem('lp_cookies_ok', '1');
+        bannerCookies.style.display = 'none';
+      });
+    })();
+  </script>
+</body>
+</html>
