@@ -1919,7 +1919,7 @@ body.pagina-lista .hero-stagger {
 }
 
 /* =========================================
-   FRANJA DE MARCAS ALIADAS CON LOGO DE FONDO Y LOGOS VECTORIALES
+   FRANJA DE MARCAS ALIADAS CON LOGO DE FONDO Y LOGOS REALES
 ========================================= */
 .marcas-seccion {
   position: relative;
@@ -1977,15 +1977,15 @@ body.pagina-lista .hero-stagger {
 }
 
 .marca-card {
-  background-color: rgba(255, 255, 255, 0.94);
+  background-color: rgba(255, 255, 255, 0.96);
   border: 1.5px solid rgba(212, 175, 55, 0.35);
   border-radius: 12px;
-  padding: 16px 14px 12px;
-  min-height: 92px;
+  padding: 14px 12px 11px;
+  min-height: 102px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   gap: 8px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
   transition:
@@ -1995,13 +1995,39 @@ body.pagina-lista .hero-stagger {
     background-color 0.25s ease;
 }
 
-.marca-card svg,
-.marca-card img {
+.marca-logo-wrap {
   width: 100%;
-  max-width: 136px;
-  height: 42px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  padding: 4px 8px;
+  overflow: hidden;
+}
+
+.marca-logo-wrap.logo-oscuro {
+  background-color: #0B0B0D;
+}
+
+.marca-logo-wrap img {
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
+  display: block;
   transition: transform 0.28s var(--ease-suave);
+}
+
+.mezclar-claro {
+  mix-blend-mode: multiply;
+}
+
+.zoom-kingter {
+  transform: scale(1.65);
+}
+
+.zoom-singer {
+  transform: scale(1.35);
 }
 
 .marca-card span {
@@ -2020,8 +2046,7 @@ body.pagina-lista .hero-stagger {
   box-shadow: 0 12px 26px rgba(212, 175, 55, 0.26);
 }
 
-.marca-card:hover svg,
-.marca-card:hover img {
+.marca-card:hover .marca-logo-wrap img:not(.zoom-kingter):not(.zoom-singer) {
   transform: scale(1.06);
 }
 
@@ -3225,12 +3250,11 @@ body.pagina-lista .hero-stagger {
     gap: 12px;
   }
   .marca-card {
-    padding: 14px 10px 10px;
-    min-height: 82px;
+    padding: 12px 10px 9px;
+    min-height: 90px;
   }
-  .marca-card svg,
-  .marca-card img {
-    height: 36px;
+  .marca-logo-wrap {
+    height: 40px;
   }
 
   /* Flotantes bien ubicados */
@@ -3295,63 +3319,4 @@ body.pagina-lista .hero-stagger {
   .btn-asesor-header small {
     display: none;
   }
-}
-
-/* Estilos para las tarjetas de marcas con logos reales */
-.tarjeta-marca {
-  background: #1a1a1a;
-  border: 1px solid #c5a85c;
-  border-radius: 12px;
-  padding: 14px;
-  text-align: center;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
-}
-
-.tarjeta-marca:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 22px rgba(197, 168, 92, 0.25);
-  border-color: #ffd700;
-}
-
-.contenedor-logo {
-  width: 100%;
-  height: 75px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 8px;
-  padding: 8px;
-  margin-bottom: 12px;
-  overflow: hidden;
-}
-
-/* Fondos adaptados según el logo original */
-.contenedor-logo.bg-black {
-  background-color: #0b0b0b !important;
-}
-
-.contenedor-logo.bg-white {
-  background-color: #ffffff !important;
-}
-
-.logo-real {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  display: block;
-}
-
-.nombre-marca {
-  color: #f1f1f1;
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  margin-top: 4px;
 }
