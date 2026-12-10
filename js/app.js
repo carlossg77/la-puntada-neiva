@@ -827,3 +827,19 @@ modalOverlay.addEventListener("click", (e) => {
 
 // Inicializar catálogo al cargar la página
 aplicarFiltros();
+
+// Compatibilidad universal para WhatsApp en MacBook (Safari/Chrome) y móviles
+document.addEventListener('click', function (e) {
+  const enlace = e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+  if (!enlace) return;
+
+  e.preventDefault();
+  try {
+    const urlOriginal = new URL(enlace.href);
+    const texto = urlOriginal.searchParams.get('text') || 'Hola La Puntada, me gustaría cotizar un producto.';
+    const urlSegura = `https://api.whatsapp.com/send?phone=573204074828&text=${encodeURIComponent(texto)}`;
+    window.open(urlSegura, '_blank', 'noopener,noreferrer');
+  } catch (err) {
+    window.open('https://api.whatsapp.com/send?phone=573204074828', '_blank', 'noopener,noreferrer');
+  }
+});
